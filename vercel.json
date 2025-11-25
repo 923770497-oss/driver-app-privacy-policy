@@ -1,28 +1,20 @@
 {
-  "version": 2,
-  "name": "driver-app-privacy-policy",
-  "builds": [
+  "rewrites": [
     {
-      "src": "*.html",
-      "use": "@vercel/static"
-    }
-  ],
-  "routes": [
-    {
-      "src": "/privacy",
-      "dest": "/index.html"
+      "source": "/privacy",
+      "destination": "/index.html"
     },
     {
-      "src": "/privacy-policy",
-      "dest": "/index.html"
+      "source": "/privacy-policy",
+      "destination": "/index.html"
     },
     {
-      "src": "/agreement",
-      "dest": "/user-agreement.html"
+      "source": "/agreement",
+      "destination": "/user-agreement.html"
     },
     {
-      "src": "/user-agreement",
-      "dest": "/user-agreement.html"
+      "source": "/user-agreement",
+      "destination": "/user-agreement.html"
     }
   ],
   "headers": [
@@ -49,4 +41,3 @@
     }
   ]
 }
-
